@@ -1,0 +1,16 @@
+body{
+    display: flex;
+    background-color: orange;
+    align-items: center;
+    flex-direction: column;
+}
+
+input{
+    margin: 40px;
+    padding: 5px;
+    font-size: 2rem;
+}
+
+#qr{
+    margin: 40px;
+}
